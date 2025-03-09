@@ -82,28 +82,21 @@ IoT 시스템은 다음과 같은 흐름으로 작동함:
 ESP32는 **Espressif Systems**에서 개발한 고성능 저전력 **SoC(System on Chip)**으로,  
 Wi-Fi 및 Bluetooth 기능을 내장하여 **IoT 및 스마트디바이스 개발**에 널리 사용되는 마이크로컨트롤러이다.
 
-ESP32의 주요 특징
-듀얼 코어 프로세서
+### ESP32의 주요 특징
 
-Tensilica Xtensa LX6 듀얼 코어 프로세서 탑재
+- **듀얼 코어 프로세서**
+  - Tensilica Xtensa LX6 **듀얼 코어 프로세서** 탑재
+- **무선 통신**
+  - **Wi-Fi**: IEEE 802.11 b/g/n 지원
+  - **Bluetooth**: Bluetooth Classic 및 BLE(Bluetooth Low Energy) 지원
+- **다양한 입출력 핀**
+  - GPIO, ADC, DAC, PWM 등 다양한 핀 제공
+- **저전력 설계**
+  - 딥 슬립 모드에서 매우 낮은 전력 소비(약 **5μA**)
+- **다양한 개발 환경 지원**
+  - **Arduino IDE, PlatformIO, Espressif ESP-IDF** 등 다양한 환경에서 개발 가능
 
-무선 통신
-
-Wi-Fi: IEEE 802.11 b/g/n 지원
-
-Bluetooth: Bluetooth Classic 및 BLE(Bluetooth Low Energy) 지원
-
-다양한 입출력 핀
-
-GPIO, ADC, DAC, PWM 등 다양한 핀 제공
-
-저전력 설계
-
-딥 슬립 모드에서 매우 낮은 전력 소비(약 5μA)
-
-다양한 개발 환경 지원
-
-Arduino IDE, PlatformIO, Espressif ESP-IDF 등 다양한 환경에서 개발 가능
+---
 
 ### 🔥오늘 강의 핵심 포인트 요약:
 - IoT 구조와 동작 원리에 대한 이해 확보
