@@ -43,3 +43,26 @@ if humidity is not None and temperature is not None:
     print(f"온도: {temperature:.1f}°C, 습도: {humidity:.1f}%")
 else:
     print("센서 값을 읽을 수 없습니다.")
+#include <DHT.h>
+
+#define DHTPIN 2     
+#define DHTTYPE DHT11  
+DHT dht(DHTPIN, DHTTYPE);
+
+void setup() {
+    Serial.begin(9600);
+    dht.begin();
+}
+
+void loop() {
+    float temp = dht.readTemperature();
+    float hum = dht.readHumidity();
+
+    Serial.print("온도: ");
+    Serial.print(temp);
+    Serial.print("°C, 습도: ");
+    Serial.print(hum);
+    Serial.println("%");
+
+    delay(2000);
+}
