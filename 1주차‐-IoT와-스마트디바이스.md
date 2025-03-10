@@ -89,7 +89,7 @@ IoT 시스템은 다음과 같은 흐름으로 작동함:
 
 ### 📖 ESP32란?
 
-ESP32는 **Espressif Systems**에서 개발한 고성능 저전력 **SoC(System on Chip)**으로,  
+ESP32는 **Espressif Systems**에서 개발한 고성능 저전력 **SoC(System on Chip)** 으로,  
 Wi-Fi 및 Bluetooth 기능을 내장하여 **IoT 및 스마트디바이스 개발**에 널리 사용되는 마이크로컨트롤러이다.
 
 ### 🎯 ESP32의 주요 특징
