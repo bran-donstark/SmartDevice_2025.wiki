@@ -52,10 +52,10 @@ Arduino IDE는 Arduino 및 ESP32 같은 마이크로컨트롤러 보드를 프�
 ### -예제 코드 업로드
 ![image](https://github.com/user-attachments/assets/aee5ae62-51b3-4d3b-8cb8-18297c16738d)
 
-**Examples > Basics > Blink** 
+**Examples > Basics > Blink** 선택
+
 ![6](https://github.com/user-attachments/assets/c0167246-0094-41a3-8651-a617302ee308)
-업로드 버튼 클릭하여 ESP32에 코드 입력
-시리얼 모니터에서 실행 결과 확인
+**코드 입력** 후 1000ms마다 반복되며 LED가 깜빡이는지 확인(추후 영상첨부)
 
 ## 8. 문제 해결
 - 포트 인식 안됨: 드라이버 재설치
