@@ -22,7 +22,7 @@ Arduino IDE는 Arduino 및 ESP32 같은 마이크로컨트롤러 보드를 프�
 2. 설치 프로그램 실행 및 안내에 따라 설치 진행 **(별도의 추가 설정없이 next만 클릭)**
 3. 설치 완료 후 Arduino IDE 실행
 
-### 추가보드 관리자 주소 추가
+### -추가보드 관리자 주소 추가
 ![1](https://github.com/user-attachments/assets/6282323f-c1e9-4cd5-8661-ed59ad3ae818)
 
 ## 6. ESP32 보드 매니저 추가
