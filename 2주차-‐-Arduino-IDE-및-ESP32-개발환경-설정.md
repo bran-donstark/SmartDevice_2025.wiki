@@ -1,4 +1,4 @@
-# 1. IDE란?
+# 📖 IDE란?
 IDE(Integrated Development Environment, 통합 개발 환경)는 코드 작성, 디버깅, 컴파일 및 실행 등을 한 곳에서 수행할 수 있도록 도와주는 소프트웨어 도구입니다.
 
 # 2. Arduino IDE란?
