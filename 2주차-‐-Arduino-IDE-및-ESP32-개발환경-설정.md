@@ -47,16 +47,12 @@ Arduino IDE는 Arduino 및 ESP32 같은 마이크로컨트롤러 보드를 프�
 
 **"보드 선택" > "보드 및 포트를 선택하세요."** 클릭 후 "DOIT ESP32 DEVKIT V1" 와 "COM3 Serial Port **(USB)**"를 선택
 
-## 7. ESP32 개발환경 설정
+## ESP32 개발환경 설정
 
-### 포트 및 보드 선택
-1. **도구(Tools) > 보드(Board) > ESP32 Dev Module** 선택
-2. **도구(Tools) > 포트(Port)**에서 ESP32 연결된 포트 선택
-
-### 예제 코드 업로드
-1. **파일(File) > 예제(Examples) > WiFi > SimpleWiFiServer** 선택
-2. 업로드 버튼 클릭하여 ESP32에 코드 전송
-3. 시리얼 모니터에서 실행 결과 확인
+### -예제 코드 업로드
+**Examples > Basics > Blink** 
+업로드 버튼 클릭하여 ESP32에 코드 전송
+시리얼 모니터에서 실행 결과 확인
 
 ## 8. 문제 해결
 - 포트 인식 안됨: 드라이버 재설치
