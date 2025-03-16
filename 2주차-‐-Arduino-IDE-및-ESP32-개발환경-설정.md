@@ -50,18 +50,9 @@ Arduino IDE는 Arduino 및 ESP32 같은 마이크로컨트롤러 보드를 프�
 ## ESP32 개발환경 설정
 
 ### -예제 코드 업로드
-![6](https://github.com/user-attachments/assets/c0167246-0094-41a3-8651-a617302ee308)
+![image](https://github.com/user-attachments/assets/aee5ae62-51b3-4d3b-8cb8-18297c16738d)
 **Examples > Basics > Blink** 
-void setup() { //이름 그대로 실행 시에 한 번 실행되는 코드다.
-  pinMode(LED_BUILTIN, OUTPUT); //pinMode 함수를 선언한 것이다.
-}
-
-void loop() { //무한반복되는 코드다.
-  digitalWrite(LED_BUILTIN, HIGH); //LED 켜기
-  delay(1000);                     //1000ms 기다리기
-  digitalWrite(LED_BUILTIN, LOW);  //LED 끄기
-  delay(1000);                     //1000ms 기다리기
-}
+![6](https://github.com/user-attachments/assets/c0167246-0094-41a3-8651-a617302ee308)
 업로드 버튼 클릭하여 ESP32에 코드 입력
 시리얼 모니터에서 실행 결과 확인
 
