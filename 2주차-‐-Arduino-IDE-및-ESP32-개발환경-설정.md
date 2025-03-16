@@ -31,6 +31,7 @@ Arduino IDE는 Arduino 및 ESP32 같은 마이크로컨트롤러 보드를 프�
 **도구(Tools) > 보드(Board) > 보드 매니저(Board Manager)** 클릭 후 검색 창에 "ESP32" 입력하여 "esp32 by Espressif Systems"를 다운로드
 
 ### -시리얼 드라이버(CP210X) 설치
+![image](https://github.com/user-attachments/assets/bff4b331-4a3b-44ff-bf1f-e9884bc43eba)
 [SILICON LABS 공식 웹사이트](https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers) 접속 및 CP210X 드라이버 다운로드
 
 ### -ESP32 보드 및 포트 선택
