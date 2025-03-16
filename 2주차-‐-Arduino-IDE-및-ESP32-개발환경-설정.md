@@ -1,6 +1,4 @@
-# 2주차: Arduino IDE 및 ESP32 개발환경 설정
-
-## 1. Arduino IDE 설치
+# 1. Arduino IDE 설치
 
 ### 요구사항
 - Arduino IDE 최신 버전 다운로드
