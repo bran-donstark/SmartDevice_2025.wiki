@@ -16,7 +16,7 @@ Arduino IDE는 Arduino 및 ESP32 같은 마이크로컨트롤러 보드를 프�
 - 라이브러리 관리
 - 시리얼 모니터 및 플로터 제공
 
-# 📍 Arduino IDE 설치
+# 📌 Arduino IDE 설치
 
 ### 요구사항
 - Arduino IDE 최신 버전 다운로드
