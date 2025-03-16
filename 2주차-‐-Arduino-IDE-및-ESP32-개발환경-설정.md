@@ -34,17 +34,16 @@ Arduino IDE는 Arduino 및 ESP32 같은 마이크로컨트롤러 보드를 프�
 ![image](https://github.com/user-attachments/assets/bff4b331-4a3b-44ff-bf1f-e9884bc43eba)
 [SILICON LABS 공식 웹사이트](https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers) 접속 및 CP210X 드라이버 다운로드
 
+![4](https://github.com/user-attachments/assets/625a9e99-1c51-47f2-8dd5-6d321c179632)
+**장치관리자 > 포트** "Silicon Labs CP210x USB to UART Bridge(COM3)"가 표시되는지 확인 
+
+![5](https://github.com/user-attachments/assets/d2f25948-b778-4534-aa85-1d66f1855c24)
+"Silicon Labs CP210x USB to UART Bridge(COM3)" 우클릭하여 드라이버 업데이트 진행
+
 ### -ESP32 보드 및 포트 선택
 ![3](https://github.com/user-attachments/assets/b67722c3-5727-4bb8-b772-a9b58bcd7cc3)
 
-**"보드 선택" > "보드 및 포트를 선택하세요."** 클릭 후 "DOIT ESP32 DEVKIT V1" 와 "COM3 Serial Port **(USB)**"를 선택한다
-
-![4](https://github.com/user-attachments/assets/625a9e99-1c51-47f2-8dd5-6d321c179632)
-
-**장치관리자 > 포트** "Silicon Labs CP210x USB to UART Bridge(COM3)"가 표시되는지 확인 
-![5](https://github.com/user-attachments/assets/d2f25948-b778-4534-aa85-1d66f1855c24)
-
-"Silicon Labs CP210x USB to UART Bridge(COM3)" 우클릭하여 드라이버 업데이트 진행
+**"보드 선택" > "보드 및 포트를 선택하세요."** 클릭 후 "DOIT ESP32 DEVKIT V1" 와 "COM3 Serial Port **(USB)**"를 선택
 
 ## 7. ESP32 개발환경 설정
 
