@@ -24,7 +24,7 @@ Arduino IDE는 Arduino 및 ESP32 같은 마이크로컨트롤러 보드를 프�
 
 ### -추가보드 관리자 주소 추가
 ![1](https://github.com/user-attachments/assets/6282323f-c1e9-4cd5-8661-ed59ad3ae818)
-파일 -> 기본설정으로 들어가 추가보드 관리자 주소에 https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json를 추가
+**파일(File) > 기본 설정(Preferences)** 추가보드 관리자 주소에 https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json를 추가
 
 ### -ESP32 보드 매니저 추가
 ![2](https://github.com/user-attachments/assets/35607f27-9866-4aab-b1f3-6ed481af4830)
