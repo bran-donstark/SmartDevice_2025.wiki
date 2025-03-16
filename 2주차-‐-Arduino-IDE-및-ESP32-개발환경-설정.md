@@ -50,6 +50,7 @@ Arduino IDE는 Arduino 및 ESP32 같은 마이크로컨트롤러 보드를 프�
 ## ESP32 개발환경 설정
 
 ### -예제 코드 업로드
+![6](https://github.com/user-attachments/assets/c0167246-0094-41a3-8651-a617302ee308)
 **Examples > Basics > Blink** 
 업로드 버튼 클릭하여 ESP32에 코드 전송
 시리얼 모니터에서 실행 결과 확인
