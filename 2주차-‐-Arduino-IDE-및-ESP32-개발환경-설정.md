@@ -30,6 +30,9 @@ Arduino IDE는 Arduino 및 ESP32 같은 마이크로컨트롤러 보드를 프�
 ![2](https://github.com/user-attachments/assets/35607f27-9866-4aab-b1f3-6ed481af4830)
 **도구(Tools) > 보드(Board) > 보드 매니저(Board Manager)** 클릭 후 검색 창에 "ESP32" 입력하여 "esp32 by Espressif Systems"를 다운로드
 
+### -시리얼 드라이버(CP210X) 설치
+https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers?tab=downloads
+
 ### -ESP32 보드 및 포트 선택
 ![3](https://github.com/user-attachments/assets/b67722c3-5727-4bb8-b772-a9b58bcd7cc3)
 **"보드 선택" > "보드 및 포트를 선택하세요."** 클릭 후 "DOIT ESP32 DEVKIT V1" 와 "COM3 Serial Port **(USB)**"를 선택한다
