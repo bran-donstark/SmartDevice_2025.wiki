@@ -1,6 +1,12 @@
 # 📖 IDE란?
 IDE(Integrated Development Environment, 통합 개발 환경)는 코드 작성, 디버깅, 컴파일 및 실행 등을 한 곳에서 수행할 수 있도록 도와주는 소프트웨어 도구.
 
+# ⚙️ IDE의 주요 기능
+- 코드 편집 및 작성
+- 보드 및 포트 관리
+- 라이브러리 관리
+- 시리얼 모니터 및 플로터 제공
+
 # 📖 Arduino IDE란?
 Arduino IDE는 Arduino 및 ESP32 같은 마이크로컨트롤러 보드를 프로그래밍하기 위한 개발 환경입니다. C++ 기반의 코드를 작성하고 업로드하며, 다양한 보드와 호환 가능.
 
@@ -9,12 +15,6 @@ Arduino IDE는 Arduino 및 ESP32 같은 마이크로컨트롤러 보드를 프�
 - 실시간 오류 감지 및 코드 자동 완성
 - 디버거 기능 내장
 - 플러그인 및 확장 기능 지원
-
-# ⚙️ IDE의 주요 기능
-- 코드 편집 및 작성
-- 보드 및 포트 관리
-- 라이브러리 관리
-- 시리얼 모니터 및 플로터 제공
 
 # 📌 Arduino IDE 설치
 ## 설치 과정
@@ -30,13 +30,9 @@ Arduino IDE는 Arduino 및 ESP32 같은 마이크로컨트롤러 보드를 프�
 ![2](https://github.com/user-attachments/assets/35607f27-9866-4aab-b1f3-6ed481af4830)
 **도구(Tools) > 보드(Board) > 보드 매니저(Board Manager)** 클릭 후 검색 창에 "ESP32" 입력하여 "esp32 by Espressif Systems"를 다운로드
 
-### ESP32 보드 URL 추가
-1. **파일(File) > 기본 설정(Preferences)** 메뉴로 이동
-2. "추가적인 보드 매니저 URL" 입력란에 아래 URL 추가:
-   ```
-   https://dl.espressif.com/dl/package_esp32_index.json
-   ```
-3. "확인" 버튼 클릭
+### -ESP32 보드 및 포트 선택
+![3](https://github.com/user-attachments/assets/b67722c3-5727-4bb8-b772-a9b58bcd7cc3)
+
 
 ## 7. ESP32 개발환경 설정
 
