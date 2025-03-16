@@ -32,7 +32,7 @@ Arduino IDE는 Arduino 및 ESP32 같은 마이크로컨트롤러 보드를 프�
 
 ### -ESP32 보드 및 포트 선택
 ![3](https://github.com/user-attachments/assets/b67722c3-5727-4bb8-b772-a9b58bcd7cc3)
-
+**"보드 선택" > "보드 및 포트를 선택하세요."** 클릭 후 "DOIT ESP32 DEVKIT V1" 와 "COM3 Serial Port **(USB)**"를 선택한다
 
 ## 7. ESP32 개발환경 설정
 
