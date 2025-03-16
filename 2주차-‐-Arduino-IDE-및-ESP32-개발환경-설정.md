@@ -1,8 +1,8 @@
 # 📖 IDE란?
-IDE(Integrated Development Environment, 통합 개발 환경)는 코드 작성, 디버깅, 컴파일 및 실행 등을 한 곳에서 수행할 수 있도록 도와주는 소프트웨어 도구입니다.
+IDE(Integrated Development Environment, 통합 개발 환경)는 코드 작성, 디버깅, 컴파일 및 실행 등을 한 곳에서 수행할 수 있도록 도와주는 소프트웨어 도구.
 
 # 📖 Arduino IDE란?
-Arduino IDE는 Arduino 및 ESP32 같은 마이크로컨트롤러 보드를 프로그래밍하기 위한 개발 환경입니다. C++ 기반의 코드를 작성하고 업로드하며, 다양한 보드와 호환됩니다.
+Arduino IDE는 Arduino 및 ESP32 같은 마이크로컨트롤러 보드를 프로그래밍하기 위한 개발 환경입니다. C++ 기반의 코드를 작성하고 업로드하며, 다양한 보드와 호환 가능.
 
 # 🎯 Arduino IDE 2.0의 특징
 - 새로운 UI 및 다크 모드 지원
