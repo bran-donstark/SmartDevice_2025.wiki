@@ -19,7 +19,7 @@ Arduino IDE는 Arduino 및 ESP32 같은 마이크로컨트롤러 보드를 프�
 # 📌 Arduino IDE 설치
 ## 설치 과정
 1. [Arduino 공식 웹사이트](https://www.arduino.cc/en/software)에서 설치 파일 다운로드
-2. 설치 프로그램 실행 및 안내에 따라 설치 진행
+2. 설치 프로그램 실행 및 안내에 따라 설치 진행(별도의 추가 설정없이 next만 클릭)
 3. 설치 완료 후 Arduino IDE 실행
 
 ## 6. ESP32 보드 매니저 추가
