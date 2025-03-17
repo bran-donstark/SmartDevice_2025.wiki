@@ -56,7 +56,7 @@ Arduino IDE는 Arduino 및 ESP32 같은 마이크로컨트롤러 보드를 프�
 
 ![6](https://github.com/user-attachments/assets/c0167246-0094-41a3-8651-a617302ee308)
 **코드 입력** 후 1000ms마다 반복되며 LED가 깜빡이는지 확인(추후 영상첨부)
-![image](https://github.com/user-attachments/assets/aba874d1-da8b-46d4-9595-56a09ff9ba51)
+![image](https://github.com/user-attachments/assets/8fd0f907-0fc8-46d9-bd61-e0aabdd5e411)
 **코드 입력** 후 1000ms마다 반복되며 LED가 깜빡이는지 확인(추후 영상첨부)
 ---
 
