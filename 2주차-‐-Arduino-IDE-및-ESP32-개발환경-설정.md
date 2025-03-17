@@ -57,7 +57,7 @@ Arduino IDE는 Arduino 및 ESP32 같은 마이크로컨트롤러 보드를 프�
 ![image](https://github.com/user-attachments/assets/8fd0f907-0fc8-46d9-bd61-e0aabdd5e411)
 코드 입력 하여 업로드, **업로드 완료 메시지 확인**
 
-## 추가 실습 - LED 점멸 속도 조절
+## 🔍추가 실습 - LED 점멸 속도 조절
 ---
 
 ## 💡 **문제 해결 과정**
