@@ -76,7 +76,7 @@ ESP32의 디지털 입력을 이용하여 버튼 상태를 감지하고, 이를 
   - **GND(접지)**: GND  
 ![image](https://github.com/user-attachments/assets/6edf29bf-1f71-457c-a6d9-f11935447c8b)
 
-
+## 버튼을 눌렀을 때 LED를 ON하는 경우
 ### 코드 작성
 
 ```cpp
