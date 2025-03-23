@@ -74,6 +74,8 @@ ESP32의 디지털 입력을 이용하여 버튼 상태를 감지하고, 이를 
   - **S(신호)**: D4  
   - **VCC(전원)**: 3.3V  
   - **GND(접지)**: GND  
+![image](https://github.com/user-attachments/assets/6edf29bf-1f71-457c-a6d9-f11935447c8b)
+
 
 ### 코드 작성
 
@@ -97,6 +99,10 @@ void loop() {
   }
 }
 ```
+
+
+https://github.com/user-attachments/assets/b59b7825-2259-4a7e-9f0d-1ff99734f03e
+
 
 ---
 
