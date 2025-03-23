@@ -26,7 +26,7 @@ ESP32는 다양한 GPIO 핀을 제공하며, 이를 통해 디지털 및 아날�
 
 ESP32의 디지털 출력을 이용하여 LED를 켜고 끄는 실습을 진행
 
-### 회로 연결
+### 🛠️회로 연결
 
 - **LED 모듈**  
   - **S(신호)**: D4  
@@ -35,7 +35,7 @@ ESP32의 디지털 출력을 이용하여 LED를 켜고 끄는 실습을 진행
 ![image](https://github.com/user-attachments/assets/084d5305-9f42-4bfe-abe2-ff5248c8de59)
 
 
-### 코드 작성
+### ✏️코드 작성
 
 ```cpp
 const int ledPin = 4; // D4 핀에 LED 연결
@@ -51,7 +51,7 @@ void loop() {
   delay(1000);                // 1초 대기
 }
 ```
-### 결과
+### 🔍결과
 
 https://github.com/user-attachments/assets/56873733-2637-4beb-abf9-75098d2df227
 
@@ -64,7 +64,7 @@ https://github.com/user-attachments/assets/56873733-2637-4beb-abf9-75098d2df227
 
 ESP32의 디지털 입력을 이용하여 버튼 상태를 감지하고, 이를 통해 LED를 제어하는 실습을 진행
 
-### 회로 연결
+### 🛠️회로 연결
 
 - **버튼 모듈**  
   - **S(신호)**: D5  
@@ -76,8 +76,8 @@ ESP32의 디지털 입력을 이용하여 버튼 상태를 감지하고, 이를 
   - **GND(접지)**: GND  
 ![image](https://github.com/user-attachments/assets/6edf29bf-1f71-457c-a6d9-f11935447c8b)
 
-## 버튼을 눌렀을 때 LED를 ON하는 경우
-### 코드 작성
+## ✅버튼을 눌렀을 때 LED를 ON하는 경우
+### ✏️코드 작성
 
 ```cpp
 const int ledPin = 4;    // D4 핀에 LED 연결
@@ -99,13 +99,13 @@ void loop() {
   }
 }
 ```
-### 결과
+### 🔍결과
 
 https://github.com/user-attachments/assets/f68bdd0b-6ee9-48a9-89c7-e393d19e7f61
 
-## 반대로 버튼을 눌렀을 때 LED를 OFF하는 경우
+## ✅반대로 버튼을 눌렀을 때 LED를 OFF하는 경우
 
-### 코드 작성
+### ✏️코드 작성
 ```cpp
 const int ledPin = 4;    // D4 핀에 LED 연결
 const int buttonPin = 5; // D5 핀에 버튼 연결
@@ -128,7 +128,7 @@ void loop() {
 }
 ```
 
-### 결과
+### 🔍결과
 https://github.com/user-attachments/assets/714a40ba-b5e7-446f-b2d9-6c1a2218aad0
 
 
