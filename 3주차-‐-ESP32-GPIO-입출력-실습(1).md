@@ -51,7 +51,7 @@ void loop() {
   delay(1000);                // 1초 대기
 }
 ```
-
+### 결과
 
 https://github.com/user-attachments/assets/56873733-2637-4beb-abf9-75098d2df227
 
@@ -99,7 +99,7 @@ void loop() {
   }
 }
 ```
-
+### 결과
 
 https://github.com/user-attachments/assets/f68bdd0b-6ee9-48a9-89c7-e393d19e7f61
 
@@ -128,11 +128,11 @@ void loop() {
 }
 ```
 
+### 결과
 https://github.com/user-attachments/assets/714a40ba-b5e7-446f-b2d9-6c1a2218aad0
 
 
 ---
 
-## 6. 결론
-
-이 실습을 통해 ESP32의 GPIO를 활용하여 디지털 및 아날로그 입출력을 제어하는 방법을 학습하였습니다. 이를 바탕으로 다양한 센서 및 액추에이터를 활용한 프로젝트를 수행할 수 있습니다.
+## 🔥 **결론 및 추가 실습 방향**
+- 
