@@ -15,6 +15,8 @@ ESP32는 다양한 GPIO 핀을 제공하며, 이를 통해 디지털 및 아날�
 - **PWM 출력 가능 핀**: GPIO 0-19, 21-23, 25-27, 32-33
 - **DAC 출력 가능 핀**: GPIO 25, 26
 - **ADC 입력 가능 핀**: GPIO 36-39 (ADC1), GPIO 0, 2, 4, 12-15, 25-27 (ADC2)
+![image](https://github.com/user-attachments/assets/199b32d7-42a6-4c31-a945-3962058a99bf)
+
 
 ---
 
