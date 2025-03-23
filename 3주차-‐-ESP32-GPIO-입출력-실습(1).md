@@ -106,6 +106,7 @@ https://github.com/user-attachments/assets/f68bdd0b-6ee9-48a9-89c7-e393d19e7f61
 ##반대로 버튼을 눌렀을 때 LED를 OFF하는 경우
 
 ### 코드 작성
+```cpp
 const int ledPin = 4;    // D4 핀에 LED 연결
 const int buttonPin = 5; // D5 핀에 버튼 연결
 int buttonState = 0;     // 버튼 상태 변수
@@ -125,6 +126,7 @@ void loop() {
     digitalWrite(ledPin, HIGH);  // 버튼이 눌리지 않으면 LED ON
   }
 }
+```
 
 ---
 
