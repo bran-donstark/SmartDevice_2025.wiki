@@ -103,7 +103,7 @@ void loop() {
 
 https://github.com/user-attachments/assets/f68bdd0b-6ee9-48a9-89c7-e393d19e7f61
 
-##반대로 버튼을 눌렀을 때 LED를 OFF하는 경우
+## 반대로 버튼을 눌렀을 때 LED를 OFF하는 경우
 
 ### 코드 작성
 ```cpp
@@ -128,42 +128,8 @@ void loop() {
 }
 ```
 
----
+https://github.com/user-attachments/assets/714a40ba-b5e7-446f-b2d9-6c1a2218aad0
 
-## 5. 아날로그 입력 (가변 저항을 통한 LED 밝기 제어)
-
-### 실습 목표
-
-가변 저항으로부터 아날로그 입력을 받아 LED의 밝기를 제어하는 실습을 진행합니다.
-
-### 회로 연결
-
-- **가변 저항 모듈**  
-  - **S(신호)**: VP(A0)  
-  - **VCC(전원)**: 3.3V  
-  - **GND(접지)**: GND  
-- **LED 모듈**  
-  - **S(신호)**: D4  
-  - **VCC(전원)**: 3.3V  
-  - **GND(접지)**: GND  
-
-### 코드 작성
-
-```cpp
-const int ledPin = 4;     // D4 핀에 LED 연결
-const int potPin = 36;    // VP(A0) 핀에 가변 저항 연결
-int sensorValue = 0;      // 센서 값 저장 변수
-
-void setup() {
-  pinMode(ledPin, OUTPUT);
-}
-
-void loop() {
-  sensorValue = analogRead(potPin); // 가변 저항 값 읽기
-  int brightness = map(sensorValue, 0, 4095, 0, 255); // 밝기 변환
-  analogWrite(ledPin, brightness); // LED 밝기 조절
-}
-```
 
 ---
 
