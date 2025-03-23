@@ -32,6 +32,8 @@ ESP32의 디지털 출력을 이용하여 LED를 켜고 끄는 실습을 진행�
   - **S(신호)**: D4  
   - **VCC(전원)**: 3.3V  
   - **GND(접지)**: GND  
+![image](https://github.com/user-attachments/assets/084d5305-9f42-4bfe-abe2-ff5248c8de59)
+
 
 ### 코드 작성
 
@@ -49,6 +51,10 @@ void loop() {
   delay(1000);                // 1초 대기
 }
 ```
+
+
+https://github.com/user-attachments/assets/56873733-2637-4beb-abf9-75098d2df227
+
 
 ---
 
