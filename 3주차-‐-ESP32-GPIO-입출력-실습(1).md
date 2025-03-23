@@ -103,6 +103,28 @@ void loop() {
 
 https://github.com/user-attachments/assets/f68bdd0b-6ee9-48a9-89c7-e393d19e7f61
 
+##반대로 버튼을 눌렀을 때 LED를 OFF하는 경우
+
+### 코드 작성
+const int ledPin = 4;    // D4 핀에 LED 연결
+const int buttonPin = 5; // D5 핀에 버튼 연결
+int buttonState = 0;     // 버튼 상태 변수
+
+void setup() {
+  pinMode(ledPin, OUTPUT);
+  pinMode(buttonPin, INPUT);
+  digitalWrite(ledPin, HIGH); // 초기 상태에서 LED 켜기
+}
+
+void loop() {
+  buttonState = digitalRead(buttonPin); // 버튼 상태 읽기
+
+  if (buttonState == HIGH) {
+    digitalWrite(ledPin, LOW); // 버튼이 눌리면 LED OFF
+  } else {
+    digitalWrite(ledPin, HIGH);  // 버튼이 눌리지 않으면 LED ON
+  }
+}
 
 ---
 
