@@ -116,10 +116,3 @@ void loop() {
 
 
 https://github.com/user-attachments/assets/fb161cb4-b77c-4dd6-bf28-ef1f2708146c
-
-
----
-
-## 🔥 **결론 및 추가 실습 방향(4주차 진행 예정)**
-- **아날로그 출력(PWM)** // PWM 출력을 이용하여 LED 밝기를 조절하는 실습을 진행
-- **아날로그 입력(가변 저항)** // 가변 저항 값을 읽어 LED 밝기를 조절하는 실습을 진행
