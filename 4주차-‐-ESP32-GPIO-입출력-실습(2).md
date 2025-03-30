@@ -1,19 +1,19 @@
 ## 📌PWM (Pulse Width Modulation)
 
 ### 📖PWM 개요
-디지털 신호를 이용해 아날로그 출력을 흉내내는 방식
+-디지털 신호를 이용해 아날로그 출력을 흉내내는 방식
 
-LED 밝기 조절, 모터 속도 제어 등에 활용
+-LED 밝기 조절, 모터 속도 제어 등에 활용
 
 ### ⚙️ESP32의 PWM 기능
-LEDC (LED Controller) 모듈을 사용하여 PWM 신호 생성
+-LEDC (LED Controller) 모듈을 사용하여 PWM 신호 생성
 
-최대 16채널 지원
+-최대 16채널 지원
 
-1~16비트 해상도 설정 가능
+-1~16비트 해상도 설정 가능
 
 ### ✅PWM 사용 방법 (Arduino IDE)
-ledcSetup(), ledcAttachPin(), ledcWrite() 함수 활용
+-ledcSetup(), ledcAttachPin(), ledcWrite() 함수 활용
 
 ## 💡아날로그 출력(PWM) 실습
 
@@ -74,7 +74,7 @@ https://github.com/user-attachments/assets/2f0a7f7f-d5c8-4bec-98ca-2fbd9a2d97f4
 - `analogRead(pinNumber)` 함수를 사용하여 값을 읽음  
 - 읽은 값을 실제 전압으로 변환하려면 전압 범위를 고려해야 함  
 
-## 💡아날로그 입력 (가변 저항)
+## 💡아날로그 입력(가변 저항) 실습
 
 ### 🎯실습 목표
 
