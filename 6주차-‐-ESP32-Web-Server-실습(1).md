@@ -45,6 +45,7 @@ while (WiFi.status() != WL_CONNECTED) {
 Serial.println("Connected with IP:");
 Serial.println(WiFi.localIP());
 
+
 ## 2. AP 모드 (Access Point Mode)
 
 ### 📌 개념
@@ -65,3 +66,4 @@ WiFi.softAP("ESP32-AccessPoint", "12345678");
 IPAddress IP = WiFi.softAPIP();
 Serial.println("AP IP address: ");
 Serial.println(IP);
+
