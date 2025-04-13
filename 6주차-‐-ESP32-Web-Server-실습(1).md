@@ -62,7 +62,11 @@ void loop() {
 
 ![image](https://github.com/user-attachments/assets/49ee99f3-5e09-48a7-ab81-cbc943d79f9a)
 
+위 코드를 입력 후 컴파일
+
 ![image](https://github.com/user-attachments/assets/aedc20fb-fd6a-400f-9bff-34c905d6789a)
+
+아래 사진과 같이 시리얼 모니터창에서 ESP32에 할당된 IP주소를 확인
 
 ![image](https://github.com/user-attachments/assets/1dbc2206-c710-4653-8322-9e2ec9b586c4)
 
