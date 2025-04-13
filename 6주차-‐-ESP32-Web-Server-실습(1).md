@@ -82,16 +82,18 @@ void loop() {
 ### ✅필요 라이브러리: ESPAsyncWebServer
 
 ![image](https://github.com/user-attachments/assets/3ebe8c88-2be3-4b17-b64d-d361f045b438)
+![image](https://github.com/user-attachments/assets/72cf2d12-00a0-4cc0-995a-b82c5092d568)
 
-라이브러리에서 ESPAsyncWebServer 검색 후 다운로드
+
+라이브러리에서 ESPAsyncWebServer, Async TCP 검색 후 다운로드
 
 ### ✏️코드작성
 ```cpp
 #include <WiFi.h>
 
 // Wi-Fi 접속 정보
-const char* ssid = "yourssid id";
-const char* password = "yourpassword";
+const char* ssid = "your ssid id";
+const char* password = "your password";
 
 // 보드에 내장된 LED 핀 (보통 GPIO2)
 const int LED_PIN = 2;
@@ -163,10 +165,17 @@ void loop() {
 }
 ```
 
+
 ![image](https://github.com/user-attachments/assets/e7a3550d-7b04-435f-883e-5f47b9814955)
+위 코드를 입력 후 컴파일
 
 ![image](https://github.com/user-attachments/assets/6e937a83-6a33-4f7d-a920-daf8bdd63c06)
+시리얼 모니터창에서 ESP32에 할당된 IP주소를 확인
 
+
+### 🔍결과
 
 https://github.com/user-attachments/assets/6c6a3c73-b942-4bb9-a651-878d0739fac3
+
+
 
