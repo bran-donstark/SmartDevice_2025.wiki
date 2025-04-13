@@ -13,3 +13,12 @@
 
 https://github.com/user-attachments/assets/6c6a3c73-b942-4bb9-a651-878d0739fac3
 
+2. AP 모드 (Access Point Mode)
+📌 개념
+ESP32가 Wi-Fi 공유기 역할을 하여 자체 네트워크를 생성합니다.
+
+✅ 특징
+인터넷 없이도 작동 가능하며 로컬 통신에 적합
+
+SSID 및 비밀번호를 직접 설정할 수 있음
+
