@@ -92,8 +92,8 @@ void loop() {
 #include <WiFi.h>
 
 // Wi-Fi 접속 정보
-const char* ssid = "your ssid id";
-const char* password = "your password";
+const char* ssid = "YourSSID";
+const char* password = "YourPassword";
 
 // 보드에 내장된 LED 핀 (보통 GPIO2)
 const int LED_PIN = 2;
