@@ -23,9 +23,7 @@ ESP32가 Wi-Fi 공유기 역할을 하여 자체 네트워크를 생성합니다
 - SSID 및 비밀번호를 직접 설정할 수 있습니다.  
 - 연결된 장치는 ESP32에서 제공하는 페이지나 서비스에 접근할 수 있습니다.
 
-
-
-
+---
 
 
 ![image](https://github.com/user-attachments/assets/49ee99f3-5e09-48a7-ab81-cbc943d79f9a)
@@ -42,11 +40,4 @@ ESP32가 Wi-Fi 공유기 역할을 하여 자체 네트워크를 생성합니다
 
 
 https://github.com/user-attachments/assets/6c6a3c73-b942-4bb9-a651-878d0739fac3
-
-# ESP32 Wi-Fi 모드 정리 (6주차 참고)
-
-ESP32는 강력한 Wi-Fi 기능을 내장하고 있어 다양한 무선 네트워크 환경에서 유연하게 활용할 수 있습니다.  
-특히, **STA 모드(Station Mode)**와 **AP 모드(Access Point Mode)**를 통해 다양한 IoT 응용이 가능합니다.
-
----
 
