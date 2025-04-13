@@ -79,7 +79,7 @@ void loop() {
 
 ## 🚨내장 LED를 제어하는 웹서버
 
-### ✅필요 라이브러리: ESPAsyncWebServer
+### ✅필요 라이브러리: ESPAsyncWebServer, Async TCP
 
 ![image](https://github.com/user-attachments/assets/3ebe8c88-2be3-4b17-b64d-d361f045b438)
 ![image](https://github.com/user-attachments/assets/72cf2d12-00a0-4cc0-995a-b82c5092d568)
