@@ -175,7 +175,8 @@ void loop() {
 
 ### 🔍결과
 
-https://github.com/user-attachments/assets/6c6a3c73-b942-4bb9-a651-878d0739fac3
+https://github.com/user-attachments/assets/acc57f89-3db7-411e-8263-d6e9ee70d17d
+
 
 
 
