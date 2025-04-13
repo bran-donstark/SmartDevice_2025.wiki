@@ -25,6 +25,40 @@ ESP32가 Wi-Fi 공유기 역할을 하여 자체 네트워크를 생성합니다
 
 ---
 
+## 🌐간단한 웹서버 구축
+
+
+### ✏️코드작성
+```cpp
+#include <WiFi.h>
+
+const char* ssid = "YourSSID";
+const char* password = "YourPassword";
+
+WiFiServer server(80);
+
+void setup() {
+  Serial.begin(115200);
+  WiFi.begin(ssid, password);
+
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(1000);
+    Serial.println("Connecting...");
+  }
+
+  Serial.println(WiFi.localIP());
+  server.begin();
+}
+
+void loop() {
+  WiFiClient client = server.available();
+  if (client) {
+    client.println("Hello from ESP32!");
+    delay(10);
+    client.stop();
+  }
+}
+```
 
 ![image](https://github.com/user-attachments/assets/49ee99f3-5e09-48a7-ab81-cbc943d79f9a)
 
