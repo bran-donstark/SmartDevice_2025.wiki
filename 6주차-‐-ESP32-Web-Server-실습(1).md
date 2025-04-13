@@ -66,11 +66,102 @@ void loop() {
 
 ![image](https://github.com/user-attachments/assets/aedc20fb-fd6a-400f-9bff-34c905d6789a)
 
-아래 사진과 같이 시리얼 모니터창에서 ESP32에 할당된 IP주소를 확인
+시리얼 모니터창에서 ESP32에 할당된 IP주소를 확인
+
+
+### 🔍결과
 
 ![image](https://github.com/user-attachments/assets/1dbc2206-c710-4653-8322-9e2ec9b586c4)
 
+해당 IP주소로 접속 시 입력해둔 코드대로 텍스트 출력
+
+---
+
+## 🚨내장 LED를 제어하는 웹서버
+
+### ✅필요 라이브러리: ESPAsyncWebServer
+
 ![image](https://github.com/user-attachments/assets/3ebe8c88-2be3-4b17-b64d-d361f045b438)
+
+라이브러리에서 ESPAsyncWebServer 검색 후 다운로드
+
+### ✏️코드작성
+```cpp
+#include <WiFi.h>
+
+// Wi-Fi 접속 정보
+const char* ssid = "yourssid id";
+const char* password = "yourpassword";
+
+// 보드에 내장된 LED 핀 (보통 GPIO2)
+const int LED_PIN = 2;
+
+// 웹서버 생성
+WiFiServer server(80);
+
+void setup() {
+  pinMode(LED_PIN, OUTPUT);       // LED 핀 출력으로 설정
+  digitalWrite(LED_PIN, LOW);     // 처음엔 꺼짐
+
+  Serial.begin(115200);
+  WiFi.begin(ssid, password);
+
+  // Wi-Fi 연결 대기
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(1000);
+    Serial.println("Connecting...");
+  }
+
+  Serial.print("Connected! IP: ");
+  Serial.println(WiFi.localIP());
+
+  server.begin();
+}
+
+void loop() {
+  WiFiClient client = server.available();
+
+  if (client) {
+    Serial.println("Client connected");
+
+    // HTTP 요청 받기
+    String request = client.readStringUntil('\r');
+    Serial.println("Request: " + request);
+    client.flush();
+
+    // 요청 분석 (LED 제어)
+    if (request.indexOf("GET /LED_ON") >= 0) {
+      digitalWrite(LED_PIN, HIGH);  // LED 켜기
+    } else if (request.indexOf("GET /LED_OFF") >= 0) {
+      digitalWrite(LED_PIN, LOW);   // LED 끄기
+    }
+
+    // HTML 페이지 전송
+    client.println("HTTP/1.1 200 OK");
+    client.println("Content-Type: text/html; charset=utf-8");
+    client.println();
+
+    client.println("<!DOCTYPE html><html>");
+    client.println("<head><title>LED 제어</title></head>");
+    client.println("<body style='text-align:center; font-family:sans-serif;'>");
+    client.println("<h1 style='color:#3498db;'>ESP32 LED 제어</h1>");
+
+    client.println("<form action=\"/LED_ON\" method=\"GET\">");
+    client.println("<button style='padding:15px 30px; font-size:20px; background-color:#3498db; color:white; border:none; border-radius:8px;'>불 켜기 🔵</button>");
+    client.println("</form><br>");
+
+    client.println("<form action=\"/LED_OFF\" method=\"GET\">");
+    client.println("<button style='padding:15px 30px; font-size:20px; background-color:#aaa; color:white; border:none; border-radius:8px;'>불 끄기 ⚫</button>");
+    client.println("</form>");
+
+    client.println("</body></html>");
+
+    delay(1);
+    client.stop();
+    Serial.println("Client disconnected");
+  }
+}
+```
 
 ![image](https://github.com/user-attachments/assets/e7a3550d-7b04-435f-883e-5f47b9814955)
 
