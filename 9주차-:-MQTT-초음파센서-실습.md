@@ -782,7 +782,7 @@ https://github.com/user-attachments/assets/093ebd4b-d99c-41a4-9f28-56cc3d0852b4
 
 - 스마트폰으로 스토어에서 IoT MQTT Panel을 다운로드하여 핫스팟 연결 후 실습 진행이 가능해짐.
 
-- 실습2의 초음파 센서 값 Publish는 그래프가 아닌 progress panel을 이용해 초음파 센서 거리를 cm단위로 표시하게 됨.
+- 실습2의 초음파 센서 값 Publish는 progress panel을 이용해 초음파 센서 거리를 cm단위로 표시하게 됨.
 
 - 실습4의 능동 부저 Subscriber 제어는 switch panel을 이용해 off 값에 0, on 값에 1을 미리 할당하여 스위치를 누르는 것 만으로 제어가 가능하게 됨.
 
