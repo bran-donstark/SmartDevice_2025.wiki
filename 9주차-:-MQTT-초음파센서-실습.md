@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h1 data-start="84" data-end="112" class="">9주차 - MQTT: 초음파 센서 실습 및 개요</h1>
+<!--StartFragment--><h1 data-start="84" data-end="112" class="">9주차 - MQTT: 초음파 센서 개요 및 실습</h1>
 <h2 data-start="114" data-end="127" class="">📌 MQTT 개요</h2>
 <h3 data-start="129" data-end="142" class="">🔷 MQTT란?</h3>
 <ul data-start="143" data-end="320">
