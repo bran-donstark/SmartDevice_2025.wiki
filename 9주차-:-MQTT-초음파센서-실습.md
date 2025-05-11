@@ -100,26 +100,6 @@ https://github.com/user-attachments/assets/b3bedd18-cf90-4308-a3d2-9c7bc132db32
 
 ## ✅실습2. 초음파 센서 값 Publish
 
-
-### 1. 라이브러리에서 PubSubClient by Nick O'Leary 다운로드
-
-![image](https://github.com/user-attachments/assets/5c768fe8-26c1-43c0-a14f-0f0cac1f1385)
-
-
-### 2. 스토어에서 IoT MQTT Panel 다운로드
-
-![image](https://github.com/user-attachments/assets/e66e0158-69f5-4c8d-80ab-2a004e25520a)
-
-### 3. SETUP A CONNECTION을 클릭 후 값을 설정
-
-![image](https://github.com/user-attachments/assets/bfca0fcd-4ba6-4c9b-ab74-10b1efd19041)
-
-![image](https://github.com/user-attachments/assets/063d8480-224c-4086-8450-ddc9567deb67)
-
-### 4. pannel 을 추가
-
-![image](https://github.com/user-attachments/assets/ccd8474f-a39e-4389-928d-5a3221408851)
-
 ### ✏️코드작성
 
 ```cpp
@@ -231,6 +211,26 @@ float readUltrasonicSensor() {
 }
 
 ```
+
+### 1. 라이브러리에서 PubSubClient by Nick O'Leary 다운로드
+
+![image](https://github.com/user-attachments/assets/5c768fe8-26c1-43c0-a14f-0f0cac1f1385)
+
+
+### 2. 스토어에서 IoT MQTT Panel 다운로드
+
+![image](https://github.com/user-attachments/assets/e66e0158-69f5-4c8d-80ab-2a004e25520a)
+
+### 3. SETUP A CONNECTION을 클릭 후 값을 설정
+
+![image](https://github.com/user-attachments/assets/bfca0fcd-4ba6-4c9b-ab74-10b1efd19041)
+
+![image](https://github.com/user-attachments/assets/063d8480-224c-4086-8450-ddc9567deb67)
+
+### 4. pannel 을 추가
+
+![image](https://github.com/user-attachments/assets/ccd8474f-a39e-4389-928d-5a3221408851)
+
 
 ### 🔥결과
 
