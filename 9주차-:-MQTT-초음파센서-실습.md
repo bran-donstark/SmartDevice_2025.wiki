@@ -53,6 +53,9 @@
 
 ![image](https://github.com/user-attachments/assets/1f4a38f3-3fcf-4e41-a543-63d000c757fb)
 
+
+### ✏️코드작성
+
 ```cpp
 const int trigPin = 12;  // 초음파 센서의 트리거 핀
 const int echoPin = 14;  // 초음파 센서의 에코 핀
@@ -89,4 +92,29 @@ void loop() {
   delay(1000);                           // 1초 대기
 }
 ```
+
+### 🔥결과
+
+https://github.com/user-attachments/assets/b3bedd18-cf90-4308-a3d2-9c7bc132db32
+
+
+## ✅초음파 센서 값 Publish
+
+
+### 1. 라이브러리에서 PubSubClient by Nick O'Leary 다운로드
+
+![image](https://github.com/user-attachments/assets/5c768fe8-26c1-43c0-a14f-0f0cac1f1385)
+
+
+### 2. 스토어에서 IoT MQTT Panel 다운로드
+
+![image](https://github.com/user-attachments/assets/e66e0158-69f5-4c8d-80ab-2a004e25520a)
+
+![image](https://github.com/user-attachments/assets/bfca0fcd-4ba6-4c9b-ab74-10b1efd19041)
+
+### 3. SETUP A CONNECTION을 클릭 후 값을 설정
+
+![image](https://github.com/user-attachments/assets/063d8480-224c-4086-8450-ddc9567deb67)
+
+### 4. pannel 을 추가
 
