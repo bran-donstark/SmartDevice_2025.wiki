@@ -47,7 +47,7 @@
 ![image](https://github.com/user-attachments/assets/eea9080b-4df3-4ffe-8505-ed7e490dd035)
 
 
-## ✅초음파 센서를 이용한 거리 측정
+## ✅실습1. 초음파 센서를 이용한 거리 측정
 
 ### 🛠️회로연결
 
@@ -98,7 +98,7 @@ void loop() {
 https://github.com/user-attachments/assets/b3bedd18-cf90-4308-a3d2-9c7bc132db32
 
 
-## ✅초음파 센서 값 Publish
+## ✅실습2. 초음파 센서 값 Publish
 
 
 ### 1. 라이브러리에서 PubSubClient by Nick O'Leary 다운로드
@@ -237,7 +237,7 @@ float readUltrasonicSensor() {
 https://github.com/user-attachments/assets/56791ee9-d93b-47d4-9c10-a5cf736448bb
 
 
-## ✅능동 부저 제어
+## ✅실습3. 능동 부저 제어
 
 ### 🛠️회로연결
 
@@ -268,7 +268,7 @@ https://github.com/user-attachments/assets/e39bad1d-a716-4631-9aed-edd78a1a6b3a
 
 
 
-## ✅능동 부저 Subscriber
+## ✅실습4. 능동 부저 Subscriber
 
 ### ✏️코드작성
 
