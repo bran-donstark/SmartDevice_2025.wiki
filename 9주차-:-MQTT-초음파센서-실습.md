@@ -37,16 +37,6 @@
 </ul>
 </li>
 </ul>
-<h3 data-start="536" data-end="551" class="">🔷 주요 용어 정리</h3>
-<div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
-용어 | 설명
--- | --
-Broker | 메시지를 중개해주는 서버
-Publisher | 메시지를 발행하는 장치/클라이언트
-Subscriber | 메시지를 구독하고 수신하는 장치/클라이언트
-Topic | 메시지가 전달되는 채널 또는 주소
-Payload | 전송되는 실제 데이터
 
-</div></div><!--EndFragment-->
 </body>
 </html>
