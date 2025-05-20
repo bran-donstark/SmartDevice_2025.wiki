@@ -574,6 +574,30 @@ firebase ClI설치 및 실행하여 로그인
 
 명령어를 실행하여 Working Directory를 설정
 
+![image](https://github.com/user-attachments/assets/20e6d44b-2beb-4225-a55e-00a587731e90)
+
+firebase projects:list 명령어를 사용하여 Firebase 프로젝트 리스트를 확인
+
+![image](https://github.com/user-attachments/assets/8b04e6cb-bf05-48d6-9b4d-0c2d89542616)
+
+firbase init 명령어를 실행하여 프로젝트 및 hosting 설정
+
+![image](https://github.com/user-attachments/assets/41c4407f-7b32-4929-ad87-f24f4e90ba02)
+
+firebase 프로젝트 초기화
+① “Use an existing project”를 선택
+② 화살표 키로 “ESP32-LIGHT-SENSOR”를 선택 후 엔터
+③ 호스팅 설정은 기본값을 사용할 예정이므로 다음 질문에 모두 엔터를 쳐 종료
+What do you want to use as your public directory? (public) <엔터>.
+Configure as a single-page app (rewrite all urls to /index.html)? (y/N) <엔터>.
+Set up automatic builds and deploys with GitHub? (y/N) <엔터>
+
+위 과정을 통해 만든 index.html을 d:\project\public 폴더로 복사
+
+![image](https://github.com/user-attachments/assets/732d633e-54a7-4f8b-91a4-51c182efb29b)
+
+
+
 
 
 
