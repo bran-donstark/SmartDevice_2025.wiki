@@ -587,6 +587,7 @@ firbase init 명령어를 실행하여 프로젝트 및 hosting 설정
 ![image](https://github.com/user-attachments/assets/41c4407f-7b32-4929-ad87-f24f4e90ba02)
 
 firebase 프로젝트 초기화
+
 ① “Use an existing project”를 선택
 
 ② 화살표 키로 “ESP32-LIGHT-SENSOR”를 선택 후 엔터
