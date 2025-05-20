@@ -565,3 +565,16 @@ firebase.initializeApp(firebaseConfig);
 
 ![image](https://github.com/user-attachments/assets/17f864ea-15d9-4517-bb12-ad3aa1b6cc04)
 
+
+# ✅Firebase 웹 앱 호스팅
+
+firebase ClI설치 및 실행하여 로그인
+
+![image](https://github.com/user-attachments/assets/63a68f1c-08c7-4d98-8810-bea070a6b41e)
+
+명령어를 실행하여 Working Directory를 설정
+
+
+
+
+
