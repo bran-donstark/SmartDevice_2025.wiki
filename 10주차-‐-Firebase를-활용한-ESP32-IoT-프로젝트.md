@@ -592,13 +592,13 @@ What do you want to use as your public directory? (public) <엔터>.
 Configure as a single-page app (rewrite all urls to /index.html)? (y/N) <엔터>.
 Set up automatic builds and deploys with GitHub? (y/N) <엔터>
 
-위 과정을 통해 만든 index.html을 d:\project\public 폴더로 복사
+위 과정을 통해 만든 index.html을 d:\project\public 폴더로 복사 후 Firebase deploy 명령어를 사용하여 웹 앱 호스팅을 시작
 
-![image](https://github.com/user-attachments/assets/732d633e-54a7-4f8b-91a4-51c182efb29b)
+![image](https://github.com/user-attachments/assets/5eb3e8c0-e459-46b7-a9f1-8d3a7083531b)
 
+CLI화면에 표시된 Hosting URL에 접속하여 결과 확인
 
+## 🔥결과
 
-
-
-
+![image](https://github.com/user-attachments/assets/17c8e458-dd89-4d98-baab-3940e8436b0e)
 
