@@ -588,8 +588,11 @@ firbase init 명령어를 실행하여 프로젝트 및 hosting 설정
 
 firebase 프로젝트 초기화
 ① “Use an existing project”를 선택
+
 ② 화살표 키로 “ESP32-LIGHT-SENSOR”를 선택 후 엔터
+
 ③ 호스팅 설정은 기본값을 사용할 예정이므로 다음 질문에 모두 엔터를 쳐 종료
+
 What do you want to use as your public directory? (public) <엔터>.
 Configure as a single-page app (rewrite all urls to /index.html)? (y/N) <엔터>.
 Set up automatic builds and deploys with GitHub? (y/N) <엔터>
