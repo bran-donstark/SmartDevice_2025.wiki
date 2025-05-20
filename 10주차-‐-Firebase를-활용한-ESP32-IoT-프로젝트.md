@@ -387,3 +387,26 @@ void loop() {
 
 ![image](https://github.com/user-attachments/assets/816a0602-b87d-4e10-b51c-fcc99c6501d3)
 
+
+# ✅시간별 조도 그래프
+
+ESP32-LIGHT-SENSOR 프로젝트 생성
+
+![image](https://github.com/user-attachments/assets/f8b07da1-6cc5-4a5e-98bd-af73017f099d)
+
+![image](https://github.com/user-attachments/assets/3be02565-be91-4cbc-86e0-5d18c37691ba)
+
+웹 앱 아이콘을 선택하여 앱 설정으로 진입
+
+![image](https://github.com/user-attachments/assets/1c60884c-6256-4287-8779-e0fc0e85d6de)
+
+
+앱 등록
+
+![image](https://github.com/user-attachments/assets/d3f8b393-e7d5-4225-a719-82022620f644)
+
+
+
+
+
+
