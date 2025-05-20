@@ -41,8 +41,22 @@
 
 ## 1.Firebase 프로젝트 만들기
 
-Firebase 홈페이지([https://firebase.google.com/?hl=ko)](https://firebase.google.com/?hl=ko)%EC%97%90)
+Firebase 홈페이지 접속하여 로그인
 ![image](https://github.com/user-attachments/assets/15785f3a-a58b-400e-98da-465e9bc104c9)
+
+![image](https://github.com/user-attachments/assets/b732ea55-deea-4003-9f2c-4baa9ed3f367)
+
+로그인 후 첫 화면에서 프로젝트 만들기를 선택
+
+![image](https://github.com/user-attachments/assets/7e261da1-ae82-48db-811a-7f0ae68f8fba)
+
+왼쪽 빌드에 들어간 뒤 RealTime Database를 클릭
+
+![image](https://github.com/user-attachments/assets/6d048d23-88ad-4f50-af84-c4a8a195a0e8)
+
+데이터베이스 만들기를 클릭
+
+![image](https://github.com/user-attachments/assets/ea33e008-a591-4b48-9b4d-2752895915f8)
 
 
 
