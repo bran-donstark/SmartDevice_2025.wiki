@@ -39,9 +39,10 @@
 2. 서버는 현재 시간 정보를 응답
 3. 클라이언트는 응답값을 기준으로 시스템 시간 보정
 
-### ✅ 사용 예시 (ESP32 기준)
+## 1.Firebase 프로젝트 만들기
 
-```cpp
-configTime(gmtOffset_sec, daylightOffset_sec, ntpServer);
+Firebase 홈페이지([https://firebase.google.com/?hl=ko)](https://firebase.google.com/?hl=ko)%EC%97%90)
+![image](https://github.com/user-attachments/assets/15785f3a-a58b-400e-98da-465e9bc104c9)
+
 
 
