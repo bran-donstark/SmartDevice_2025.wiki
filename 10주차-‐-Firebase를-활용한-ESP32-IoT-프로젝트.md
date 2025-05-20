@@ -85,6 +85,8 @@ Database의 읽기, 쓰기 규칙을 설정
 ![image](https://github.com/user-attachments/assets/a0fb6f9c-e15b-449d-a147-8fe0d3894506)
 
 
+## ✅Firebase를 활용한 LED 제어
+
 ## ✏️코드작성
 
 ```cpp
@@ -210,7 +212,35 @@ void loop() {
 https://github.com/user-attachments/assets/2a9d3a23-92cd-423c-ab8a-9b52ca4e2222
 
 
+## ✅Firebase를 활용한 LED 제어
 
+## 🛠️회로연결
+
+![image](https://github.com/user-attachments/assets/86b3fac5-95a6-4a26-bbd6-2853886d007a)
+
+
+## ✏️코드작성
+
+```cpp
+int sensorPin = 34;
+int value = 0;
+
+void setup() {
+  Serial.begin(115200);
+}
+
+void loop() {
+  value = analogRead(sensorPin);
+
+  Serial.println(value);
+
+  delay(500);
+}
+```
+
+## 🔥결과 
+
+Uploading 2.mp4…
 
 
 
