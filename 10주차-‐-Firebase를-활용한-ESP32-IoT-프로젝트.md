@@ -54,9 +54,163 @@ Firebase 홈페이지 접속하여 로그인
 
 ![image](https://github.com/user-attachments/assets/6d048d23-88ad-4f50-af84-c4a8a195a0e8)
 
-데이터베이스 만들기를 클릭
+데이터베이스 만들기를 클릭 후 설정
 
 ![image](https://github.com/user-attachments/assets/ea33e008-a591-4b48-9b4d-2752895915f8)
+
+![image](https://github.com/user-attachments/assets/c1a1803e-1154-4d47-96a0-a3ac4bc78121)
+
+![image](https://github.com/user-attachments/assets/4d137554-1f71-466b-a60d-e90effc36538)
+
+Database의 읽기, 쓰기 규칙을 설정
+
+![image](https://github.com/user-attachments/assets/66e15cb5-01f1-44ae-be5e-4d5c31669b64)
+
+ Authentication 설정
+
+![image](https://github.com/user-attachments/assets/8f2f9ce4-9cf4-4c96-ab59-e02651cde418)
+
+익명 선택
+
+![image](https://github.com/user-attachments/assets/c94cb4fa-7cd1-4532-81f1-ab6b665e39eb)
+
+![image](https://github.com/user-attachments/assets/8ad131e4-f3f9-4f1c-b3ce-e19fc941f07d)
+
+프로젝트 설정으로 이동 후 웹API키 확인 및 복사
+
+![image](https://github.com/user-attachments/assets/6ab61ec0-ee9f-4b58-8a93-62c1fa06dfaf)
+
+라이브러리에서 Firebase ESP32 Client by Mobizt 설치
+
+![image](https://github.com/user-attachments/assets/a0fb6f9c-e15b-449d-a147-8fe0d3894506)
+
+
+## ✏️코드작성
+
+```cpp
+#include <WiFi.h>
+#include <FirebaseESP32.h>
+
+//Provide the token generation process info.
+#include "addons/TokenHelper.h"
+//Provide the RTDB payload printing info and other helper functions.
+#include "addons/RTDBHelper.h"
+
+// Firebase 설정
+#define FIREBASE_HOST "your_firebase_host"
+#define FIREBASE_AUTH "your_firebase_auth"
+#define WIFI_SSID "your_wifi_ssid"
+#define WIFI_PASSWORD "your_wifi_password"
+
+// 내장 LED 핀 설정
+#define LED_PIN 2
+
+// Firebase 객체 생성
+FirebaseData firebaseData;
+
+FirebaseAuth auth;
+FirebaseConfig config;
+bool signupOK = false;
+unsigned long sendDataPrevMillis = 0;
+
+void setup_wifi() {
+  delay(10);
+  // Wi-Fi 네트워크에 연결 시작
+  Serial.println();
+  Serial.print("연결 중인 Wi-Fi: ");
+  Serial.println(WIFI_SSID);
+
+  WiFi.begin(WIFI_SSID, WIFI_PASSWORD);
+
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    Serial.print(".");
+  }
+
+  Serial.println("");
+  Serial.println("Wi-Fi 연결됨");
+  Serial.println("IP 주소: ");
+  Serial.println(WiFi.localIP());
+}
+
+void setup() {
+  // 시리얼 통신 초기화
+  Serial.begin(115200);
+
+  // WiFi 연결
+  setup_wifi();
+
+  // API 키를 할당합니다.(필수)
+  config.api_key = FIREBASE_AUTH;
+
+  //RTDB URL을 할당합니다.(필수)
+  config.database_url = FIREBASE_HOST;
+
+  /* Sign up */
+  if (Firebase.signUp(&config, &auth, "", "")){
+    Serial.println("ok");
+    signupOK = true;
+  }
+  else{
+    Serial.printf("%s\n", config.signer.signupError.message.c_str());
+  }
+
+  // 긴 실행 시간이 필요한 토큰 생성 작업을 위한 콜백 함수를 할당합니다.
+  config.token_status_callback = tokenStatusCallback; 
+
+  Firebase.begin(&config, &auth);
+  Firebase.reconnectWiFi(true);
+  // 내장 LED 핀 설정
+  pinMode(LED_PIN, OUTPUT);
+
+  // "/ledState" 경로를 0으로 초기화
+  if (Firebase.ready() && signupOK)
+  {
+    if (Firebase.setInt(firebaseData, "/ledState", 0)){
+      Serial.println("PASSED");
+      Serial.println("PATH: " + firebaseData.dataPath());
+      Serial.println("TYPE: " + firebaseData.dataType());
+    }
+    else {
+      Serial.println("FAILED");
+      Serial.println("REASON: " + firebaseData.errorReason());
+    }
+  }
+}
+void loop() {
+  // Firebase.ready() 함수는 인증 작업을 처리하기 위해 반복적으로 호출되어야 합니다.
+  if (Firebase.ready() && signupOK && \
+  (millis() - sendDataPrevMillis > 2000 || sendDataPrevMillis == 0))
+  {
+    sendDataPrevMillis = millis();
+
+    // Firebase에서 LED 상태 가져오기
+    int ledState = 0;
+    if (Firebase.getInt(firebaseData, "/ledState")) {
+      if (firebaseData.dataType() == "int") {
+        ledState = firebaseData.intData();
+        Serial.println(ledState);
+        if (ledState == 1) {
+          digitalWrite(LED_PIN, HIGH);
+        } else {
+          digitalWrite(LED_PIN, LOW);
+        }
+      }
+    }
+    else {
+        Serial.println(firebaseData.errorReason());
+    }
+  }
+}
+```
+
+## 🔥결과 
+
+
+https://github.com/user-attachments/assets/2a9d3a23-92cd-423c-ab8a-9b52ca4e2222
+
+
+
 
 
 
