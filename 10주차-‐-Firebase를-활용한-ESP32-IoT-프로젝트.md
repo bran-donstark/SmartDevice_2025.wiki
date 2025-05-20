@@ -240,7 +240,10 @@ void loop() {
 
 ## 🔥결과 
 
-Uploading 2.mp4…
+
+https://github.com/user-attachments/assets/61143f01-b6c7-4c45-8cfa-84e6911a9210
+
+
 
 
 
