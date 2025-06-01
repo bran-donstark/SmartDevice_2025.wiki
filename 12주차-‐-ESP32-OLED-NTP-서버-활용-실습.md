@@ -24,6 +24,8 @@
 
 ---
 
+## ✅OLED에 문자 Display
+
 ## 1. 라이브러리 설치
 Adafruit_SSD1306와 Adafruit_GFX 라이브러리 설치
 
