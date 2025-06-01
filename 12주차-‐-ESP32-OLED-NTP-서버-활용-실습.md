@@ -24,15 +24,14 @@
 
 ---
 
-## ✅OLED에 문자 Display
-
-## 1. 라이브러리 설치
+## 라이브러리 설치
 Adafruit_SSD1306와 Adafruit_GFX 라이브러리 설치
 
 ![image](https://github.com/user-attachments/assets/d6c3133f-196d-413e-9e15-4d94440dbbde)
 
 ![image](https://github.com/user-attachments/assets/dc499ceb-5916-4f82-8a09-494301d64de0)
 
+## ✅OLED 디스플레이 문자 출력
 
 ## 🛠️회로연결
 ![image](https://github.com/user-attachments/assets/e4b20c61-e518-47b7-8cbe-52ade08282dc)
@@ -82,6 +81,17 @@ void loop() {
   delay(2000);
 }
 ```
+
+## 🔥결과
+
+![oled1](https://github.com/user-attachments/assets/83511a05-43de-43f4-880d-a06fed48f1f1)
+
+
+---
+
+
+## ✅OLED 디스플레이 현재 시간 출력
+
 
 
 
