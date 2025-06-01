@@ -32,10 +32,12 @@ Adafruit_SSD1306와 Adafruit_GFX 라이브러리 설치
 ![image](https://github.com/user-attachments/assets/dc499ceb-5916-4f82-8a09-494301d64de0)
 
 
-🛠️회로연결
+## 🛠️회로연결
 ![image](https://github.com/user-attachments/assets/e4b20c61-e518-47b7-8cbe-52ade08282dc)
 
 
+
+## ✏️코드작성
 ```cpp
 #include <Adafruit_GFX.h>
 #include <Adafruit_SSD1306.h>
