@@ -24,7 +24,7 @@
 
 ---
 
-1. 라이브러리 설치
+## 1. 라이브러리 설치
 Adafruit_SSD1306와 Adafruit_GFX 라이브러리 설치
 
 ![image](https://github.com/user-attachments/assets/d6c3133f-196d-413e-9e15-4d94440dbbde)
