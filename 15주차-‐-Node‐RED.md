@@ -76,6 +76,12 @@ Node.js 홈페이지(https://nodejs.org/en/) 접속하여 설치
 
 ![image](https://github.com/user-attachments/assets/754d1fb0-a3f6-4635-962b-0118f2b2e333)
 
+---
+
+
+## inject 노드
+
+
 
 
 
