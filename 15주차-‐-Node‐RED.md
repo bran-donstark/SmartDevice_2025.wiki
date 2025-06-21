@@ -63,10 +63,18 @@ Node.js 설치
 Node.js 홈페이지(https://nodejs.org/en/) 접속하여 설치
 
 
+![image](https://github.com/user-attachments/assets/280984bb-e1dc-4eae-bb8f-299118f23adb)
+
 
 관리자 권한 명령 프롬프트 실행
+"npm install -g --unsafe-perm node-red" 입력
+
+![image](https://github.com/user-attachments/assets/1c39df8e-af18-4186-833c-efa410e41a13)
+
+
 "node-red" 입력 → URL 실습 페이지 실행
 
+![image](https://github.com/user-attachments/assets/754d1fb0-a3f6-4635-962b-0118f2b2e333)
 
 
 
