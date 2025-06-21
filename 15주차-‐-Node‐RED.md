@@ -96,6 +96,7 @@ Node.js 홈페이지(https://nodejs.org/en/) 접속하여 설치
 ![image](https://github.com/user-attachments/assets/1f5c486b-ab84-4bd5-a268-976c3aa61dc0)
 
 3초마다 안녕하세요를 반복
+
 --- 
 
 ## 메시지 객체 출력
