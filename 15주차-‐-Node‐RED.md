@@ -149,12 +149,16 @@ function 노드가 없는경우 반말로 안녕만 출력
 
 ## 덧셈처리
 
-![image](https://github.com/user-attachments/assets/e6d5f0e1-d7dc-46a9-b62b-142081448c86)
+![image](https://github.com/user-attachments/assets/2648affd-c42c-41af-91bd-466a129f317a)
 
+number로 바꾸고 3입력
 
 ![image](https://github.com/user-attachments/assets/9127fa82-997d-4562-978f-42d295481367)
 
 위와 같이 노드 설정
+
+![image](https://github.com/user-attachments/assets/d8687887-f654-48b4-838a-34499adac481)
+
 
 
 
