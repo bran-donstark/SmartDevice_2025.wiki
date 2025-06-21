@@ -81,8 +81,34 @@ Node.js 홈페이지(https://nodejs.org/en/) 접속하여 설치
 
 ## inject 노드
 
+![image](https://github.com/user-attachments/assets/c5682563-b4eb-49d5-9024-f36c7d33938c)
 
+ inject와 debug 노드를 가져와 연결
 
+![image](https://github.com/user-attachments/assets/5fc85cea-0367-4d40-9f95-a9f23903bd1e)
+
+노드를 클릭하여 디버그 메시지 확인
+
+![image](https://github.com/user-attachments/assets/8b99da8b-011b-453a-b6c9-7d786766c5b4)
+
+![image](https://github.com/user-attachments/assets/99fefd4c-fcd6-488c-8507-836fa641f939)
+
+![image](https://github.com/user-attachments/assets/1f5c486b-ab84-4bd5-a268-976c3aa61dc0)
+
+3초마다 안녕하세요를 반복
+--- 
+
+## 메시지 객체 출력
+
+![image](https://github.com/user-attachments/assets/9495c1f5-d823-4005-bd4d-6de16dd7baf1)
+
+![image](https://github.com/user-attachments/assets/24f66ea5-1511-420d-b8a5-00be6988bf2c)
+
+![image](https://github.com/user-attachments/assets/8f4a216c-8635-4bbe-b35b-5588f219f287)
+
+---
+
+## 각 속성값 전달
 
 
 
