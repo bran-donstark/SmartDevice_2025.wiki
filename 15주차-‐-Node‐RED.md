@@ -128,8 +128,34 @@ debug 2를 새로 추가하여 설정
 
 ---
 
+## function 노드
 
-function 노드
+![image](https://github.com/user-attachments/assets/0191a7f4-840b-457d-832b-e60c7e5f579a)
+
+
+![image](https://github.com/user-attachments/assets/5e7b98ae-0cda-4b2e-8c1d-d497929b3338)
+
+각 노드 설정
+
+![image](https://github.com/user-attachments/assets/da6f8138-f388-4595-bb8d-6acf3a4266f9)
+
+function 노드가 있는경우
+
+![image](https://github.com/user-attachments/assets/952c9fe3-0b22-4b4f-87c0-a88fb288e996)
+
+function 노드가 없는경우 반말로 안녕만 출력
+
+---
+
+## 덧셈처리
+
+![image](https://github.com/user-attachments/assets/e6d5f0e1-d7dc-46a9-b62b-142081448c86)
+
+
+![image](https://github.com/user-attachments/assets/9127fa82-997d-4562-978f-42d295481367)
+
+위와 같이 노드 설정
+
 
 
 
