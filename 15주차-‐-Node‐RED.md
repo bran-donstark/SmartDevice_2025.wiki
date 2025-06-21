@@ -126,8 +126,10 @@ debug 2를 새로 추가하여 설정
 
 ![image](https://github.com/user-attachments/assets/47f578cf-4b5d-4754-9144-a409486a8b15)
 
+---
 
 
+function 노드
 
 
 
