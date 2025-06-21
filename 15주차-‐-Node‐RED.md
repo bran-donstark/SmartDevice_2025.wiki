@@ -102,14 +102,29 @@ Node.js 홈페이지(https://nodejs.org/en/) 접속하여 설치
 
 ![image](https://github.com/user-attachments/assets/9495c1f5-d823-4005-bd4d-6de16dd7baf1)
 
+위와 같이 설정 후
+
 ![image](https://github.com/user-attachments/assets/24f66ea5-1511-420d-b8a5-00be6988bf2c)
 
+object로 변경
+
 ![image](https://github.com/user-attachments/assets/8f4a216c-8635-4bbe-b35b-5588f219f287)
+
+결과
 
 ---
 
 ## 각 속성값 전달
 
+![image](https://github.com/user-attachments/assets/c29d8ada-62c7-46f4-a6ae-9652f1c19204)
+
+위와 같이 설정
+
+![image](https://github.com/user-attachments/assets/ae210372-c3ae-41d7-8301-aecf87e05f74)
+
+debug 2를 새로 추가하여 설정
+
+![image](https://github.com/user-attachments/assets/47f578cf-4b5d-4754-9144-a409486a8b15)
 
 
 
