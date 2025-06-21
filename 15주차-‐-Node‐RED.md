@@ -54,7 +54,17 @@
 
 ---
 
+## 실습 준비
 
+Node.js 설치
+
+![image](https://github.com/user-attachments/assets/7367f231-d28e-4fc6-befe-60e6a0955495)
+
+Node.js 홈페이지(https://nodejs.org/en/) 접속하여 설치
+
+
+관리자 권한 명령 프롬프트 실행
+"node-red" 입력 → URL 실습 페이지 실행
 
 
 
