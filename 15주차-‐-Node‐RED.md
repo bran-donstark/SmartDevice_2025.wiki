@@ -63,6 +63,7 @@ Node.js 설치
 Node.js 홈페이지(https://nodejs.org/en/) 접속하여 설치
 
 
+
 관리자 권한 명령 프롬프트 실행
 "node-red" 입력 → URL 실습 페이지 실행
 
