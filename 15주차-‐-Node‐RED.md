@@ -1,5 +1,7 @@
 # Node-RED
 
+<img width="254" height="247" alt="image" src="https://github.com/user-attachments/assets/acdcaf90-4849-4e6e-94ea-5ad38d90cff7" />
+
 **Node-RED**는 **시각적 프로그래밍 도구**로, 브라우저 기반의 플로우(flow) 에디터를 통해 다양한 하드웨어 장치, API, 온라인 서비스 등을 **연결하고 자동화**할 수 있도록 설계된 도구입니다.
 
 ---
